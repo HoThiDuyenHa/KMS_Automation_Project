@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC002-Verify Appointment Booking with Dynamic Date</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4b2eec69-04b9-4aaa-806b-511ca2ac08da</testCaseGuid>
+</TestCaseEntity>

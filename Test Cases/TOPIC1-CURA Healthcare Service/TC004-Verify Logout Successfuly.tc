@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC004-Verify Logout Successfuly</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f923b525-1705-4b0f-9b1c-23d88be944f2</testCaseGuid>
+</TestCaseEntity>

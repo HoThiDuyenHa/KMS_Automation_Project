@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC005-Verify Summary Page UI by Visual Checkpoint</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>639df6c7-1ee7-4c6e-b98c-15312652e4f4</testCaseGuid>
+</TestCaseEntity>
